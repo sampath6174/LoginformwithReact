@@ -1,0 +1,241 @@
+.registercontainer {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    padding: 5px;
+}
+
+.RegisterForm {
+    width: 100%;
+    border-radius: 10px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 10px;
+    padding: 20px 10px;
+
+}
+
+
+/* ================= SCROLL ================= */
+
+.registerSide {
+    width: 50%;
+    height: 100%;
+
+    overflow-y: auto;
+}
+
+.registerSide::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* ================= HEADING ================= */
+
+.registerHeading h3 {
+    font-size: 1.8rem;
+}
+
+
+/* ================= PARAGRAPH ================= */
+
+.registerPara {
+    font-size: 0.65rem;
+    text-align: center;
+}
+
+
+/* ================= INPUT CONTAINERS ================= */
+
+.registerUsername,
+.registerEmail,
+.registerPassword,
+.registerConfirmPassword {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+/* ================= LABELS ================= */
+
+.registerUsernameText,
+.registerEmailText,
+.registerPasswordText,
+.registerConfirmPasswordText {
+    font-size: 0.75rem;
+
+    margin-left: 4px;
+}
+
+
+/* ================= INPUT GROUP ================= */
+
+.registerInputGroup {
+    width: 100%;
+
+    display: flex;
+
+    background-color: rgb(236, 232, 232);
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+
+/* ================= INPUT ICON ================= */
+
+.registerInputIcon {
+    width: 45px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-right: 1px solid #ddd;
+
+    font-size: .8rem;
+}
+
+
+/* ================= INPUT ================= */
+
+.registerInput {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding: 6px;
+
+    font-size: .9rem;
+}
+
+
+/* ================= REGISTER BUTTON ================= */
+
+.registerBtn {
+    width: 100%;
+
+    border: none;
+
+    padding: 8px;
+
+    border-radius: 8px;
+
+    background-color: rgb(52, 122, 251);
+
+    color: white;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    margin-top: 5px;
+}
+
+
+/* ================= OR ================= */
+
+.registerHrAndOr {
+    width: 80%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    position: relative;
+}
+
+.registerHr {
+    width: 100%;
+}
+
+.registerOr {
+    height: 100%;
+
+    text-align: center;
+
+    position: absolute;
+
+    right: 45%;
+
+    padding: 3px;
+
+    background-color: white;
+
+    font-size: 0.9rem;
+}
+
+
+/* ================= GOOGLE ================= */
+
+.registerGoogle {
+    display: flex;
+
+    border: 1px solid rgb(174, 173, 173);
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 5px;
+
+    width: 100%;
+
+    padding: 8px;
+
+    background-color: white;
+
+    border-radius: 8px;
+
+    font-size: .9rem;
+
+    cursor: pointer;
+}
+
+.registerGoogle p {
+    margin: 0;
+
+    font-size: .9rem;
+}
+
+.registerGoogleImg {
+    width: 15px;
+
+    height: 15px;
+}
+
+.registerGoogleImg img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* ================= SIGN IN ================= */
+
+.registerToLogin {
+    font-size: 0.8rem;
+}
+
+.registerToLogin a {
+    cursor: pointer;
+}
